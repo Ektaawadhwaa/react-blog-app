@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+#root {
+    min-height: 100vh;
+}
+
+html {
+    background: #F5F1E8;
+}
+
+body {
+    margin: 0;
+    background-color: #F5F1E8;
+    color: #171A18;
+}
+
+::selection {
+    background-color: #CFE1D8;
+    color: #183F33;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid #245C4A;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.browser-css {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: #252A27;
+}
+
+.browser-css > * + * {
+    margin-top: 1.4em;
+}
+
+.browser-css h1,
+.browser-css h2,
+.browser-css h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    line-height: 1.25;
+    margin-top: 1.8em;
+    color: #171A18;
+}
+
+.browser-css h1 {
+    font-size: 1.9rem;
+}
+
+.browser-css h2 {
+    font-size: 1.55rem;
+}
+
+.browser-css h3 {
+    font-size: 1.25rem;
+}
+
+.browser-css p {
+    margin: 0;
+}
+
+.browser-css a {
+    color: #245C4A;
+    text-decoration: underline;
+    text-decoration-color: #C46F2D;
+    text-underline-offset: 3px;
+}
+
+.browser-css blockquote {
+    border-left: 4px solid #C46F2D;
+    padding: 1rem 0 1rem 1.25rem;
+    font-style: italic;
+    color: #4E554F;
+    background: #F3DFCB;
+    border-radius: 0 0.75rem 0.75rem 0;
+}
+
+.browser-css img {
+    border-radius: 1rem;
+    width: 100%;
+    height: auto;
+}
+
+.browser-css ul,
+.browser-css ol {
+    padding-left: 1.4em;
+}
+
+.browser-css li + li {
+    margin-top: 0.4em;
+}
+
+.browser-css code {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    background: #E9E1D2;
+    padding: 0.15em 0.4em;
+    border-radius: 0.35em;
+    font-size: 0.9em;
+}
+
+.browser-css pre {
+    background: #202522;
+    color: #FFFDF8;
+    padding: 1.25em;
+    border-radius: 0.9em;
+    overflow-x: auto;
+}
+
+.browser-css pre code {
+    background: transparent;
+    padding: 0;
+    color: inherit;
+}
