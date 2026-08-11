@@ -1,6 +1,11 @@
   React Blog Platform
 
 A full-stack blogging platform built with **React, Appwrite, Redux Toolkit, and Tailwind CSS**.
+## 🌐 Live Demo
+
+**[View the deployed application](https://react-blog-app-tawny-eight.vercel.app/)**
+
+Deployed with **Vercel**.
 
 Users can create accounts, publish blog posts, upload featured images, edit or delete their own posts, and browse published content.
 
