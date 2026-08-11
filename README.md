@@ -1,8 +1,72 @@
-# React + Vite
+  React Blog Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack blogging platform built with **React, Appwrite, Redux Toolkit, and Tailwind CSS**.
 
-Currently, two official plugins are available:
+Users can create accounts, publish blog posts, upload featured images, edit or delete their own posts, and browse published content.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+
+- 🔐 User authentication with Appwrite
+- 📝 Create and publish blog posts
+- ✏️ Edit existing posts
+- 🗑️ Delete posts
+- 🖼️ Upload and manage featured images
+- 📖 Rich-text editing with TinyMCE
+- 🔎 Browse published posts
+- 👤 User account/profile
+- 📱 Responsive design
+- 🎨 Modern editorial-style UI
+- ⚡ Client-side state management with Redux Toolkit
+- 🔒 Appwrite database and storage integration
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- React
+- React Router
+- Redux Toolkit
+- React Hook Form
+- Tailwind CSS
+- TinyMCE
+- Vite
+
+### Backend / Services
+
+- Appwrite Authentication
+- Appwrite Databases
+- Appwrite Storage
+
+## 📁 Project Structure
+
+```text
+src/
+├── appwrite/
+│   ├── auth.js
+│   └── config.js
+│
+├── components/
+│   ├── Header/
+│   ├── Footer/
+│   ├── PostForm/
+│   ├── PostCard/
+│   ├── Login/
+│   ├── Signup/
+│   └── ...
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── AllPosts.jsx
+│   ├── Post.jsx
+│   ├── AddPost.jsx
+│   ├── EditPost.jsx
+│   └── Account.jsx
+│
+├── store/
+│   └── authSlice.js
+│
+├── conf/
+│   └── conf.js
+│
+├── App.jsx
+└── main.jsx
